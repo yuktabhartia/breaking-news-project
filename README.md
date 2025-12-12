@@ -8,7 +8,7 @@ A real-time backend service that processes news notifications and identifies bre
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│  Your Mac (full RAM access)                         │
+│                          │
 │  ┌─────────────────────┐                            │
 │  │ Model Service       │  ← ML model runs here      │
 │  │ localhost:8000      │                            │
